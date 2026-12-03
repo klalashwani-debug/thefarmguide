@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script id="_wauq2d">var _wau = _wau || []; _wau.push(["small", "ack9qejsmu", "q2d"]);</script><script async src="//waust.at/s.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>thefarmguide · a practical guide to farming</title>
@@ -148,6 +147,8 @@
       <a href="https://commons.wikimedia.org/wiki/File:Saffronfarm-860808.jpg">Safa.daneshvar</a> (CC BY-SA 3.0, Wikimedia Commons).
     </p>
   </div>
+    <script id="_wauq2d">var _wau = _wau || []; _wau.push(["small", "ack9qejsmu", "q2d"]);</script><script async src="//waust.at/s.js"></script>
+
 </footer>
 
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
