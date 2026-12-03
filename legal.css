@@ -1,0 +1,31 @@
+/* Hallmark · shape: Long Document · genre: editorial · theme: Garden (deal 3/3, seed single-farming-guide-beginner-f649·5fb2429a·2026-12-03·r0) · job: read · draw: 91dc1d
+ * hero: none · nav: edge-aligned · footer: colophon · imagery: none · signature: ruled hairline legal document, warm oat paper
+ * axes: light/roman-serif/chromatic-green · posture: restrained · contrast: pass · fold: n/a · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, legal boilerplate cannot be page-specific; marked placeholders, no invented facts */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); border-radius: var(--radius-card); text-decoration: none; }
+.skip:focus-visible { top: var(--space-md); }
+
+.legal { padding-block: var(--section-gap); }
+.legal .container { max-width: 72ch; }
+.legal__back { display: inline-block; margin-bottom: var(--space-xl); font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); text-decoration: none; }
+.legal__back:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
+.legal h1 { max-width: none; margin-bottom: var(--space-md); }
+.legal__meta { color: var(--color-muted); font-size: var(--text-sm); margin-bottom: var(--space-2xl); padding-bottom: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.legal__note { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-lg); margin-bottom: var(--space-2xl); }
+.legal__note p { max-width: none; }
+.legal article > p, .legal article li { color: var(--color-ink-2); line-height: 1.65; }
+.legal article p { margin-bottom: var(--space-md); }
+.legal h2 { font-size: var(--text-title); margin-top: var(--space-2xl); margin-bottom: var(--space-sm); max-width: none; padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.legal h3 { font-size: var(--text-md); margin-top: var(--space-lg); margin-bottom: var(--space-2xs); }
+.legal ul { padding-left: var(--space-lg); margin-bottom: var(--space-md); }
+.legal li { margin-bottom: var(--space-2xs); }
+.legal a { color: var(--color-ink); text-decoration-color: var(--color-accent); }
+.legal a:hover { color: var(--color-accent); }
+.legal .fill { padding: 0 0.25em; border: 1px dashed color-mix(in oklch, var(--color-muted) 70%, transparent); border-radius: 3px; color: var(--color-muted); }
+.legal .closing { border-top: var(--rule-hair) solid var(--color-rule-2); padding-top: var(--space-lg); margin-top: var(--space-2xl); color: var(--color-muted); font-size: var(--text-sm); }
+.legal__back { white-space: nowrap; }
+nav[aria-label="Footer"] ul { flex-wrap: wrap; }
+@media (max-width: 40rem) { nav[aria-label="Footer"] ul { flex-direction: column; gap: var(--space-md); } }
