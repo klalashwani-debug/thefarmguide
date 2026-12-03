@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script id="_wauq2d">var _wau = _wau || []; _wau.push(["small", "ack9qejsmu", "q2d"]);</script><script async src="//waust.at/s.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>thefarmguide · a practical guide to farming</title>
